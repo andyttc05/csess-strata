@@ -1,0 +1,17 @@
+
+> test
+> node studio/test.mjs
+
+chrome 160.0.8195.44 https://andyttc05.github.io/csess-strata/
+chrome mouse, reset, keyboard, wheel, zoom bounds, spin, expansion, morph and dialog passed
+chrome five unique reduced-motion views, navigation and both downloads passed
+axe []
+chrome emulated touchscreen drag and pinch passed
+chrome responsive bounds, touch mode and reset passed
+chrome five stills in forced graphics fallback passed
+webkit 27.2 https://andyttc05.github.io/csess-strata/
+webkit mouse, reset, keyboard, wheel, zoom bounds, spin, expansion, morph and dialog passed
+webkit five unique reduced-motion views, navigation and both downloads passed
+webkit responsive bounds, touch mode and reset passed
+webkit five stills in forced graphics fallback passed
+No page, console or HTTP errors

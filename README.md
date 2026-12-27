@@ -40,6 +40,7 @@ Open http://localhost:4173/ and leave the server running. In another terminal ru
 ```sh
 npx playwright install webkit
 npm test
+npm run geometry
 npm run brand
 npm run studies
 npm run render -- --movie

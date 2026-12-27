@@ -8,7 +8,8 @@
     "test": "node studio/test.mjs",
     "render": "node studio/render.mjs",
     "build": "esbuild src/app.js --bundle --minify --outfile=docs/exhibition.js",
-    "brand": "node studio/brand.mjs"
+    "brand": "node studio/brand.mjs",
+    "geometry": "node studio/geometry.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",

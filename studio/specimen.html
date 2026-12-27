@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="../docs/style.css" />
+    <title>CSESS · Identity proofs</title>
+    <style>
+      body {
+        padding: 55px 60px 46px;
+        background: #f9f8fa;
+      }
+      header {
+        padding: 0;
+        align-items: center;
+      }
+      h1 {
+        font-size: 46px;
+        margin: 0;
+      }
+      section {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 18px;
+        margin: 36px 0;
+      }
+      figure {
+        height: 307px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: white;
+      }
+      figure:first-child {
+        background: #fdf9f6;
+      }
+      figure:nth-child(3) {
+        background: #281049;
+        color: white;
+      }
+      figure img {
+        width: 160px;
+        margin-bottom: 20px;
+      }
+      figure:first-child > img {
+        width: 407px;
+      }
+      figcaption {
+        position: absolute;
+        bottom: 16px;
+        left: 20px;
+        font-size: 14px;
+        letter-spacing: -0.03em;
+      }
+      section + section {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+      section + section figure {
+        height: 268px;
+        background: #eeebf5;
+      }
+      section + section figure:nth-child(3) {
+        background: #fff;
+        color: var(--ink);
+        gap: 24px;
+        align-items: baseline;
+        padding-top: 94px;
+      }
+      .avatar {
+        display: grid;
+        place-items: center;
+        width: 167px;
+        height: 167px;
+        border-radius: 50%;
+        background: #6526ba;
+        margin-bottom: 20px;
+      }
+      .avatar img {
+        width: 104px;
+        margin: 0;
+      }
+      .poster {
+        width: 148px;
+        background: #f7f5fb;
+        height: 208px;
+        margin-bottom: 18px;
+        box-shadow: 0 10px 20px #12043d18;
+        padding: 11px;
+        letter-spacing: -0.07em;
+        font-weight: 520;
+        line-height: 0.94;
+        font-size: 21px;
+        position: relative;
+      }
+      .poster img {
+        display: block;
+        width: 134px;
+        margin: 4px -4px;
+      }
+      .poster small {
+        position: absolute;
+        bottom: 10px;
+        left: 11px;
+        letter-spacing: -0.03em;
+        font-size: 9px;
+        font-weight: 700;
+      }
+      footer {
+        padding: 0;
+        padding-top: 24px;
+        justify-content: flex-start;
+        gap: 0;
+      }
+      footer div {
+        flex: 1;
+        font: 12px Plex;
+      }
+      footer div:before {
+        content: '';
+        height: 34px;
+        display: block;
+        background: var(--swatch);
+        margin-bottom: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>CSESS / Identity proofs</h1>
+      <p class="eyebrow">Beyond Dimensions</p>
+    </header>
+    <section>
+      <figure>
+        <img src="../docs/assets/original.png" alt="" />
+        <figcaption>01 &nbsp; Original lockup</figcaption>
+      </figure>
+      <figure>
+        <img src="../docs/assets/mark.svg" alt="" />
+        <figcaption>02 &nbsp; Seven planes</figcaption>
+      </figure>
+      <figure>
+        <img src="../docs/assets/white.svg" alt="" />
+        <figcaption>03 &nbsp; Single ink on aubergine</figcaption>
+      </figure>
+    </section>
+    <section>
+      <figure>
+        <div class="avatar"><img src="../docs/assets/white.svg" alt="" /></div>
+        <figcaption>04 &nbsp; Circular crop</figcaption>
+      </figure>
+      <figure>
+        <div class="poster">
+          Beyond<br />Dimensions<img
+            src="../docs/assets/view-0.webp"
+            alt=""
+          /><small>CSESS</small>
+        </div>
+        <figcaption>05 &nbsp; Exhibition poster</figcaption>
+      </figure>
+      <figure>
+        <img src="../docs/assets/ink.svg" style="width: 64px" alt="" /><img
+          src="../docs/assets/ink.svg"
+          style="width: 32px"
+          alt=""
+        /><img src="../docs/assets/ink.svg" style="width: 24px" alt="" /><img
+          src="../docs/assets/ink.svg"
+          style="width: 16px"
+          alt=""
+        />
+        <figcaption>06 &nbsp; 64 / 32 / 24 / 16 px</figcaption>
+      </figure>
+    </section>
+    <footer>
+      <div style="--swatch: #1c1921">#1C1921</div>
+      <div style="--swatch: #491575">#491575</div>
+      <div style="--swatch: #6526ba">#6526BA</div>
+      <div style="--swatch: #8643c5">#8643C5</div>
+      <div style="--swatch: #9655d0">#9655D0</div>
+      <div style="--swatch: #ad74e2">#AD74E2</div>
+      <div style="--swatch: #c093f5">#C093F5</div>
+    </footer>
+  </body>
+</html>

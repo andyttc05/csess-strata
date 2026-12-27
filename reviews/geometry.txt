@@ -1,0 +1,5 @@
+
+> geometry
+> node studio/geometry.mjs
+
+645 samples across five states and 20 directed transitions. 5800 vertices per sheet. Topology, normal lengths, section and depth bounds passed.
