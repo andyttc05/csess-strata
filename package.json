@@ -1,0 +1,23 @@
+{
+  "name": "csess-beyond-dimensions",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4173 -d docs",
+    "studies": "node studio/studies.mjs",
+    "test": "node studio/test.mjs",
+    "render": "node studio/render.mjs",
+    "build": "esbuild src/app.js --bundle --minify --outfile=docs/exhibition.js",
+    "brand": "node studio/brand.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0"
+  }
+}
